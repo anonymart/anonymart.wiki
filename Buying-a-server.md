@@ -1,7 +1,4 @@
-Buying the server
--------------
-
-This is probably the hardest part.
+This is probably the hardest part of a setup.
 You should look for a provider who accept Bitcoin and that has not strict practices on verifying customers identities.
 
 One of the best resources for finding out such providers is:
