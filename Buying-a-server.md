@@ -46,7 +46,7 @@ or
 
  > proxychains firefox 
 
-Keep in mind that this should not be done with tor-browser because it's iser agents and other specifics are detected by the anti fraud system.
+Keep in mind that this should not be done with tor-browser because it's user agents and other specifics are detected by the anti fraud system.
 
 If the socks proxy is working you should be able to browse the internet. If nothing loads, just get another socks and change the proxychains configuration.
 
